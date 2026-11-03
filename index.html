@@ -7,23 +7,22 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
     <link href="styles/styles.css" rel="stylesheet">
-    <title>My Coffee House</title>
+    <title>Midterm Project</title>
 </head>
 <body>
-    <!--add skip links-->
-    <nav class="skip-link">
-        <ul>
-            <li><a href="#coffee-image">Skip to Coffee Image</a></li>
-            <li><a href="#our-offer">Skip to Offer</a></li>
-            <li><a href="#the-menu">Skip to Menu</a></li>
-            <li><a href="#aboutus">Skip to About Us</a></li>
-        </ul>
-    </nav>
-    
     <div class="container">
+        <!--add skip links-->
+        <nav class="skip-link">
+            <ul>
+                <li><a href="#coffee-image">Skip to Coffee Image</a></li>
+                <li><a href="#our-offer">Skip to Offer</a></li>
+                <li><a href="#the-menu">Skip to Menu</a></li>
+                <li><a href="#aboutus">Skip to About Us</a></li>
+            </ul>
+        </nav>
         <!--nav is on top of the page-->
         <nav class="mainnav">
-            <ul>
+            <ul class="wrapper">
                 <li class="logolink">
                     <a href="#home"> 
                         <img src="images/my-coffee-shop-logo.svg" alt="coffee shop logo">
@@ -36,105 +35,119 @@
                 </li>
             </ul>
         </nav>
-        <header>
+        <header id="home">
             <div class="bannerimage">
                 <img src="images/hero-background.jpg" alt="a girl is making coffee">
             </div>
             <!-- use flex here to arrange elements vertically-->
-            <article class="header-container">                
-                <h1>EXPERIENCE COFFEE LIKE NEVER BEFORE</h1>
-                <p>We craft more than beverages; we curate memories, one flavorful moment at a time. Embrace the aroma and let every visit be a chapter in your coffee story.</p>
-                <button class="gotomenu">Explore our menu</button>
+            <article class="header-container">
+                <div class="wrapper">
+                    <h1>EXPERIENCE COFFEE LIKE NEVER BEFORE</h1>
+                    <p>We craft more than beverages; we curate memories, one flavorful moment at a time. Embrace the aroma and let every visit be a chapter in your coffee story.</p>
+                    <button class="gotomenu">Explore our menu</button>
+                </div>
             </article>
         </header>
         
         <main>
             <!-- use flex here to arrange elements vertically-->
-            <section id="coffee-image" class="mainimgheader">                
-                <p class="orangetitle">Welcome to My Coffee House</p>
-                <!-- add <br> to break the sentence into 2 line-->
-                <h3>EXPERIENCE A NEW WAY <br>TO TASTE COFFEE</h3>
-                <!-- use grid here-->
-                <div class="imgcollection">
-                    <img src="images/latte.jpeg" alt="a cup of latte">
-                    <img src="images/coffee-beans.jpeg" alt="a glass of coffee beans">
-                    <img src="images/pouring-coffee.jpeg" alt="a person making the pouring coffee">
-                    <img src="images/three-cups.jpeg" alt="three cups of coffee">
-                    <img src="images/smiling-employee.jpeg" alt="a girl is smiling">
+            <section id="coffee-image" class="mainimgheader">
+                <!-- use a wrapper class and orangetitle to style in css, 
+                 This will allow me to control the layout more easily.-->
+                <div class="wrapper">
+                    <h2 class="orangetitle">Welcome to My Coffee House</h2>
+                    <!-- add <br> to break the sentence into 2 line-->
+                    <h3>EXPERIENCE A NEW WAY <br>TO TASTE COFFEE</h3>
+                    <!-- use grid here-->
+                    <div class="imgcollection">
+                        <img src="images/latte.jpeg" alt="a cup of latte">
+                        <img src="images/coffee-beans.jpeg" alt="a glass of coffee beans">
+                        <img src="images/pouring-coffee.jpeg" alt="a person making the pouring coffee">
+                        <img src="images/three-cups.jpeg" alt="three cups of coffee">
+                        <img src="images/smiling-employee.jpeg" alt="a girl is smiling">
+                    </div>
                 </div>
             </section>
             <section id="our-offer" class="reason">
-                <p class="orangetitle">What we Offer</p>
-                <h3>Why visit us?</h3>
-                <div class="reasonbox">
-                    <div>
-                        <img src="images/fair-trade.svg" alt="fair trade svg">
-                        <h3>Fair Trade Coffee</h3>
-                        <p>We build direct relationships with the farmers and producers who help in the development of delicious, sustainable and organic coffee.</p>
-                    </div>
-                    <div>
-                        <img src="images/local-baked-goods.svg" alt="loacl baked good coffee bean">
-                        <h3>Local baked goods</h3>
-                        <p>We use local products to bake our goods and bring in a variety of treats from local bakers with our community.</p>
-                    </div>
-                    <div>
-                        <img src="images/made-with-love.svg" alt="smiling employee svg">
-                        <h3>Made with love</h3>
-                        <p>We value our customers and make it our priority to serve everyone with respect and a friendly smile to start their day of right.</p>
+                <div class="wrapper">
+                    <h2 class="orangetitle">What we Offer</h2>
+                    <h3>Why visit us?</h3>
+                    <div class="reasonbox">
+                        <div>
+                            <img src="images/fair-trade.svg" alt="fair trade svg">
+                            <h3>Fair Trade Coffee</h3>
+                            <p>We build direct relationships with the farmers and producers who help in the development of delicious, sustainable and organic coffee.</p>
+                        </div>
+                        <div>
+                            <img src="images/local-baked-goods.svg" alt="loacl baked good coffee bean">
+                            <h3>Local baked goods</h3>
+                            <p>We use local products to bake our goods and bring in a variety of treats from local bakers with our community.</p>
+                        </div>
+                        <div>
+                            <img src="images/made-with-love.svg" alt="a cup of coffee with heart svg">
+                            <h3>Made with love</h3>
+                            <p>We value our customers and make it our priority to serve everyone with respect and a friendly smile to start their day of right.</p>
+                        </div>
                     </div>
                 </div>
             </section>
             <section id="the-menu" class="ourmenu">
                 <img src="images/coffee-shop.jpeg" alt="a coffee shop"> 
                 <article class="coffeeshop">
-                    <div>
-                        <p class="orangetitle">Our Menu</p>
-                        <h3>Explore what we have to offer you</h3>
-                        <button class="gotomenu">Explore our menu</button>
-                    </div>
-                    <div id="viewlocations">
-                        <p class="orangetitle">Locations</p>
-                        <h3>Find your nearest coffee shop</h3>
-                        <button>View Locations</button>
+                    <div class="wrapper">
+                        <div class="menu-panel">
+                            <h2 class="orangetitle">Our Menu</h2>
+                            <h3>Explore what we have to offer you</h3>
+                            <button class="gotomenu">Explore our menu</button>
+                        </div>
+                        <div id="viewlocations" class="location-panel">
+                            <h2 class="orangetitle">Locations</h2>
+                            <h3>Find your nearest coffee shop</h3>
+                            <button>View Locations</button>
+                        </div>
                     </div>
                 </article>
             </section>
             <section id="aboutus" class="readstory">
-                <img src="images/about-us.jpeg" alt="a man making coffee">
-                <article>
-                    <p class="orangetitle">About Us</p>
-                    <h3>Read our story</h3>
-                    <p>In the heart of our community, My Coffee House emerged as a humble local coffee shop that sought to redefine the coffee experience. Founded with a passion for quality brews and a commitment to fostering genuine connections, we embarked on this journey with a vision to create a warm and inviting space for coffee enthusiasts and casual patrons alike.</p>
-                    <p>My Coffee House quickly became a cherished gathering spot, where the rich aroma of freshly ground coffee beans mingled with the laughter of friends and the tapping of keyboards from those seeking a cozy workspace.</p>
-                    <button>Learn more</button>
-                </article>
+                <div class="wrapper">
+                    <img src="images/about-us.jpeg" alt="a man making coffee">
+                    <article>
+                        <h2 class="orangetitle">About Us</h2>
+                        <h3>Read our story</h3>
+                        <p>In the heart of our community, My Coffee House emerged as a humble local coffee shop that sought to redefine the coffee experience. Founded with a passion for quality brews and a commitment to fostering genuine connections, we embarked on this journey with a vision to create a warm and inviting space for coffee enthusiasts and casual patrons alike.</p>
+                        <p>My Coffee House quickly became a cherished gathering spot, where the rich aroma of freshly ground coffee beans mingled with the laughter of friends and the tapping of keyboards from those seeking a cozy workspace.</p>
+                        <button>Learn more</button>
+                    </article>
+                </div>
             </section>
             <section class="testimonials">
-                <p class="orangetitle">Testimonials</p>
-                <h3>What our customers say about us</h3>
-                <article class="testimonials-list">
-                    <div class="testimonial-card">
-                        <img src="images/testimonial-1.jpeg" alt="a person drinking coffee">
-                        <div class="testimonial-content">
-                            <p>"I always make a point to visit My Coffee Company when in Ottawa. Delicious coffee and friendly service."</p>
-                            <cite>Jane D., Toronto</cite>
+                <div class="wrapper">
+                    <h2 class="orangetitle">Testimonials</h2>
+                    <h3>What our customers say about us</h3>
+                    <article class="testimonials-list">
+                        <div class="testimonial-card">
+                            <img src="images/testimonial-1.jpeg" alt="a person drinking coffee">
+                            <div class="testimonial-content">
+                                <p>"I always make a point to visit My Coffee Company when in Ottawa. Delicious coffee and friendly service."</p>
+                                <cite>Jane D., Toronto</cite>
+                            </div>
                         </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <img src="images/testimonial-2.jpeg" alt="a man working in the coffee shop">
-                        <div class="testimonial-content">
-                            <p>"Great atmosphere to get some work done while enjoying a cup or two of incredible coffee."</p>
-                            <cite>Scott S., Ottawa</cite>
+                        <div class="testimonial-card">
+                            <img src="images/testimonial-2.jpeg" alt="a man working in the coffee shop">
+                            <div class="testimonial-content">
+                                <p>"Great atmosphere to get some work done while enjoying a cup or two of incredible coffee."</p>
+                                <cite>Scott S., Ottawa</cite>
+                            </div>
                         </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <img src="images/testimonial-3.jpeg" alt="a woman having a cold coffee">
-                        <div class="testimonial-content">
-                            <p>"Best coffee in Ottawa and the service is top notch. Would highly recommend a visit."</p>
-                            <cite>Susie F., Ottawa</cite>
+                        <div class="testimonial-card">
+                            <img src="images/testimonial-3.jpeg" alt="a woman having a cold coffee">
+                            <div class="testimonial-content">
+                                <p>"Best coffee in Ottawa and the service is top notch. Would highly recommend a visit."</p>
+                                <cite>Susie F., Ottawa</cite>
+                            </div>
                         </div>
-                    </div>
-                </article>
+                    </article>
+                </div>
             </section>
         </Main>
         <footer>
