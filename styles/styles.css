@@ -127,10 +127,12 @@ nav.skip-link a{
     left:10px;
     background: #000000;
     color: #ffffff;
-    z-index: 10;
+    z-index: 100;
     /*after I restyle the full page with adding a wrapper, 
     I find that my skip link can't be rich by keyboard, 
-    but it work before, I use tab to change the focus, how can I fix this?*/
+    but it work before, I use tab to change the focus, how can I fix this?
+    >> the mainnav z-index is 10, and here I used to gave z-index 10 too, so the mainnav is on top of the skip link
+    so I change the z-index to 100, the problem is fixed!!*/
 }
 nav.skip-link a:focus {
     top:0;
