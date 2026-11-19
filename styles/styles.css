@@ -127,7 +127,7 @@ nav.skip-link a{
     left:10px;
     background: #000000;
     color: #ffffff;
-    z-index: 100;
+    z-index: 1000;
     /*after I restyle the full page with adding a wrapper, 
     I find that my skip link can't be rich by keyboard, 
     but it work before, I use tab to change the focus, how can I fix this?
